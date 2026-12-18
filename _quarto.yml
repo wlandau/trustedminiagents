@@ -15,7 +15,10 @@ book:
   subtitle: "Engineering AI Errors Out of Agents"
   date: 2026-11-05
   author:
-    - name: "Will Landau"
+    - name: "William Michael Landau"
+      email: will.landau.oss@gmail.com
+      url: https://github.com/wlandau
+      orcid: 0000-0003-1878-3253
     - name: "Sam Parmar"
   site-url: https://trustedminiagents.dev
   description: >
